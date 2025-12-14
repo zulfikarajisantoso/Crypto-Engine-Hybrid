@@ -1,0 +1,34 @@
+{
+  "name": "crypto-engine",
+  "version": "1.0.0",
+  "description": "RSA encryption utilities using OAEP SHA-256 for Node.js",
+  "type": "module",
+  "exports": {
+    "./rsaEncrypt": "./rsa/rsaEncrypt.js",
+    "./rsaDecrypt": "./rsa/rsaDecrypt.js",
+    "./aesGcmEncrypt": "./aes/aesGcmEncrypt.js"
+  },
+  "keywords": [
+    "rsa",
+    "encryption",
+    "decryption",
+    "crypto",
+    "node-forge",
+    "oaep",
+    "sha256",
+    "security"
+  ],
+  "author": "laperman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zulfikarajisansoto/crypto-engine"
+  },
+  "bugs": {
+    "url": "https://github.com/zulfikarajisansoto/crypto-engine/issues"
+  },
+  "homepage": "https://github.com/zulfikarajisansoto/crypto-engine#readme",
+  "dependencies": {
+    "node-forge": "^1.3.3"
+  }
+}
