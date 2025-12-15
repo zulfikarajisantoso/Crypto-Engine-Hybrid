@@ -1,6 +1,6 @@
 {
   "name": "crypto-engine-aes",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Hybrid cryptography utilities for Node.js using RSA-OAEP and AES-GCM",
   "type": "module",
   "main": "./index.js",
