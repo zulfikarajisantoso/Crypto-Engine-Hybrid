@@ -1,33 +1,35 @@
 {
-  "name": "crypto-engine",
-  "version": "1.0.0",
-  "description": "RSA encryption utilities using OAEP SHA-256 for Node.js",
+  "name": "crypto-engine-aes",
+  "version": "1.0.1",
+  "description": "Hybrid cryptography utilities for Node.js using RSA-OAEP and AES-GCM",
   "type": "module",
+  "main": "./index.js",
   "exports": {
+    ".": "./index.js",
     "./rsaEncrypt": "./rsa/rsaEncrypt.js",
     "./rsaDecrypt": "./rsa/rsaDecrypt.js",
     "./aesGcmEncrypt": "./aes/aesGcmEncrypt.js"
   },
   "keywords": [
     "rsa",
+    "aes-gcm",
     "encryption",
     "decryption",
     "crypto",
     "node-forge",
     "oaep",
-    "sha256",
     "security"
   ],
-  "author": "laperman",
+  "author": "laperrman",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/zulfikarajisansoto/crypto-engine"
+    "url": "git+https://github.com/zulfikarajisantoso/Crypto-Engine-Hybrid.git"
   },
   "bugs": {
-    "url": "https://github.com/zulfikarajisansoto/crypto-engine/issues"
+    "url": "https://github.com/zulfikarajisantoso/Crypto-Engine-Hybrid/issues"
   },
-  "homepage": "https://github.com/zulfikarajisansoto/crypto-engine#readme",
+  "homepage": "https://github.com/zulfikarajisantoso/Crypto-Engine-Hybrid#readme",
   "dependencies": {
     "node-forge": "^1.3.3"
   }

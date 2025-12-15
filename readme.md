@@ -1,6 +1,7 @@
 # crypto-engine 🔐
-
-Hybrid cryptography utilities for Node.js using **RSA-OAEP** and **AES-GCM**.
+Hybrid cryptography utilities for Node.js designed for secure API communication.
+This package combines RSA-OAEP for secure key exchange and AES-GCM for authenticated
+payload encryption, following modern cryptographic best practices.
 
 This package is designed for secure API communication where:
 - AES-GCM is used to encrypt request/response payloads
