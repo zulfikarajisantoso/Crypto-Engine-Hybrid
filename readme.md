@@ -13,6 +13,7 @@ This package is designed for secure API communication where:
 - Authenticated encryption (confidentiality + integrity)
 - Base64-friendly output for APIs
 - ES Module support
+- HMAC SHA-256 hash generator to Hex Lower
 
 ---
 
@@ -54,3 +55,11 @@ const decryptedStr = rsaDecrypt(
   AES_KEY_BASE64,
   IV_STRING
 );
+
+### HMAC SHA-256 hash generator Hex Lower
+
+const hmacHexLower = hmacSha256HexLower (
+  signInput, mAesKey
+)
+
+
