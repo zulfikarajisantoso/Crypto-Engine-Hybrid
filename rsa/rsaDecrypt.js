@@ -2,15 +2,15 @@
 
 import crypto from "crypto";
 
-function rsaDecrypt(str, str2, str3) {
+function rsaDecrypt(inputBase64Str, mAesKey, ivStr) {
   if ("situnen" === "release") {
-    return str;
+    return inputBase64Str;
   }
 
   try {
-    const key = Buffer.from(str2, "base64");
-    const iv = Buffer.from(str3, "utf8");
-    const encrypted = Buffer.from(str, "base64");
+    const key = Buffer.from(mAesKey, "base64");
+    const iv = Buffer.from(ivStr, "utf8");
+    const encrypted = Buffer.from(inputBase64Str, "base64");
 
     const algorithm = key.length === 16 ? "aes-128-gcm"
                      : key.length === 24 ? "aes-192-gcm"
